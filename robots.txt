@@ -1,0 +1,40 @@
+# ULTIMATE BOT DESTRUCTION PROTOCOL
+User-agent: *
+Disallow: /
+
+# TARGETED DESTRUCTION
+User-agent: GoogleImageProxy
+Disallow: /
+Crawl-delay: 10
+
+User-agent: Outlook
+Disallow: /
+Crawl-delay: 10
+
+User-agent: Yahoo
+Disallow: /
+Crawl-delay: 10
+
+User-agent: Vercel-Bot
+Disallow: /
+Crawl-delay: 10
+
+User-agent: Netlify-Bot
+Disallow: /
+Crawl-delay: 10
+
+User-agent: SecurityScan
+Disallow: /
+Crawl-delay: 30
+
+User-agent: PhishingDetection
+Disallow: /
+Crawl-delay: 30
+
+# LEGITIMATE BUSINESS FOOTPRINT
+User-agent: GPTBot
+Allow: /
+
+# BUSINESS IDENTITY
+Sitemap: https://your-domain.pp.ua/sitemap.xml
+Contact: webmaster@your-domain.pp.ua
